@@ -1,3 +1,5 @@
+Fork with changed seek behaviour of the arrow keys.
+
 <div align="center">  <img src="./materialious/static/logo.svg" width="200px" />
   <br />
   <br />
